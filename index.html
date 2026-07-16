@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Personal Execution OS</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div class="brand">
+        <h1>Execution OS</h1>
+        <p>90-day cashflow, job, client, health, EMI, and discipline system.</p>
+        <button class="btn primary" id="printBtn">Print / Save as PDF</button>
+      </div>
+      <hr style="border-color: var(--line); border-width: 0 0 1px; margin: 16px 0;">
+      <nav class="nav" id="sectionNav"></nav>
+    </aside>
+    <main class="main">
+      <section class="hero">
+        <div class="card">
+          <span class="badge">Main identity</span>
+          <h2>AI-powered business systems builder</h2>
+          <p>You solve business problems using websites, dashboards, automations, AI-assisted content, and clear communication. For 90 days, no random identity switching.</p>
+          <div class="callout"><b>Daily operating sentence:</b> I do not wait to feel confident. I create proof, send messages, collect money, and track the truth.</div>
+        </div>
+        <div class="card">
+          <h3>Today's non-negotiables</h3>
+          <ul>
+            <li>Applications before tutorials.</li>
+            <li>Outreach before polishing.</li>
+            <li>Follow-ups before new ideas.</li>
+            <li>Walk daily.</li>
+            <li>No work without advance.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>7-day scoreboard</h2>
+        <div class="kpis">
+          <div class="kpi"><strong id="kpiApps">0</strong><span>job applications</span></div>
+          <div class="kpi"><strong id="kpiOutreach">0</strong><span>client outreach</span></div>
+          <div class="kpi"><strong id="kpiFollowups">0</strong><span>follow-ups</span></div>
+          <div class="kpi"><strong id="kpiMoney">INR 0</strong><span>net money</span></div>
+          <div class="kpi"><strong id="kpiSteps">0</strong><span>avg steps</span></div>
+          <div class="kpi"><strong id="kpiScore">0.0</strong><span>avg daily score</span></div>
+        </div>
+      </section>
+
+      <section class="card" style="margin-top: 16px;">
+        <h2>Daily tracker</h2>
+        <p class="muted">Data is stored locally in your browser. Export CSV weekly.</p>
+        <div class="form-grid" id="trackerForm"></div>
+        <div class="actions">
+          <button class="btn primary" id="saveTracker">Save / Update Today</button>
+          <button class="btn" id="exportCSV">Export CSV</button>
+          <button class="btn danger" id="clearTracker">Clear Tracker</button>
+        </div>
+        <div id="trackerOutput"></div>
+      </section>
+
+      <section class="card" style="margin-top: 16px;">
+        <h2>Weekly review form</h2>
+        <div class="form-grid" id="reviewForm"></div>
+        <div class="actions"><button class="btn primary" id="saveReview">Save Weekly Review</button><span class="muted" id="reviewSaved"></span></div>
+      </section>
+
+      <section style="margin-top: 20px;">
+        <h2>Plan sections</h2>
+        <div id="sections"></div>
+      </section>
+
+      <section style="margin-top: 20px;">
+        <h2>Daily command cards</h2>
+        <div class="grid three" id="commandCards"></div>
+      </section>
+      <p class="footer-note">Medical note: this web app is a planning and tracking tool, not medical advice. For dog bite review, obesity-related checks, serious sleep issues, or compulsive behavior affecting life, consult a qualified professional.</p>
+    </main>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
